@@ -1,0 +1,11 @@
+{
+  "name": "unified-wechat-bot",
+  "version": "1.0.0",
+  "description": "Unified WeChat Bot - RPG + Soul Treehole",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.0",
+    "xml2js": "^0.6.2"
+  }
+}
